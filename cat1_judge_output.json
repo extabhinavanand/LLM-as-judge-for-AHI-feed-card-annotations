@@ -1,0 +1,1492 @@
+[
+  {
+    "Unique ID": "S_001",
+    "rep_id": "rep_1",
+    "Card Title": "Wrist pain while golfing",
+    "Card Contents (Insight) - Card was generated August 14": "I remember you mentioned your left wrist has started to hurt when you golf. Have you found any exercises or stretches that help alleviate the pain?",
+    "1. Data Observation": "No",
+    "model_label": "NO",
+    "_model_conf": 0.9,
+    "_model_rationale": "No explicit Fitbit metric or comparison is stated; it's a general question about wrist pain and exercises."
+  },
+  {
+    "Unique ID": "S_002",
+    "rep_id": "rep_1",
+    "Card Title": "Steps and Sleep",
+    "Card Contents (Insight) - Card was generated August 14": "On average, you've taken 6272 steps per day over the past month. That's lower than most Fitbit users like you. But you also average 7 hours and 6 minutes of sleep, and your REM sleep is 1 hour and 42 minutes, both of which are longer than most other Fitbit users. Do you feel this is a good balance, or would you like to increase your daily steps?",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.98,
+    "_model_rationale": "Provides explicit metrics (6,272 steps/day, 7h 6m sleep, 1h 42m REM) and comparisons to other Fitbit users."
+  },
+  {
+    "Unique ID": "S_003",
+    "rep_id": "rep_1",
+    "Card Title": "Weekends: a chance to catch up on sleep",
+    "Card Contents (Insight) - Card was generated August 14": "Over the past month, you've slept an average of 1 hour and 42 minutes longer on weekends than on weekdays. You've also been getting more deep sleep on weekends. What do you do differently on weekends that helps you sleep longer and more deeply?",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.96,
+    "_model_rationale": "Includes a concrete metric: you slept an average of 1h 42m longer on weekends than weekdays over the past month, plus a comparative statement about more deep sleep on weekends."
+  },
+  {
+    "Unique ID": "S_004",
+    "rep_id": "rep_1",
+    "Card Title": "Your heart rate variability is looking good",
+    "Card Contents (Insight) - Card was generated August 14": "Your average heart rate variability is 72 ms, which is higher than 87% of other Fitbit users of similar age and gender. That's great! Since you're prioritizing recovery this week, here are some ways to keep it up: prioritize rest and recovery, manage stress, hydrate regularly, and fuel properly. Maintaining a good heart rate variability could help as you train for your half marathon and also support your overall health.",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.97,
+    "_model_rationale": "States a concrete metric (HRV 72 ms) and a comparative benchmark (higher than 87% of similar Fitbit users)."
+  },
+  {
+    "Unique ID": "S_005",
+    "rep_id": "rep_1",
+    "Card Title": "On the road to recovery",
+    "Card Contents (Insight) - Card was generated August 14": "We noticed you've recently switched your focus to recovery. Getting enough sleep is a key part of that. Your sleep efficiency has been pretty high lately, which means you're sleeping soundly when you're in bed. But you've also been getting shorter sleep durations. Try spending a bit more time in bed to increase your overall sleep time and get the most out of your rest.",
+    "1. Data Observation": "Yes",
+    "model_label": "NO",
+    "_model_conf": 0.83,
+    "_model_rationale": "No specific numbers or explicit comparisons are provided; phrases like “pretty high lately” and “shorter sleep durations” are vague without quantified metrics."
+  },
+  {
+    "Unique ID": "S_006",
+    "rep_id": "rep_1",
+    "Card Title": "Consistent Deep Sleep",
+    "Card Contents (Insight) - Card was generated August 14": "Despite your bedtimes varying quite a bit, you've been getting a pretty consistent amount of deep sleep, which is important for physical recovery. You mentioned being affected by too much light in your room on weekends. Addressing that issue might help you get even more consistent sleep overall!",
+    "1. Data Observation": "Yes",
+    "model_label": "NO",
+    "_model_conf": 0.86,
+    "_model_rationale": "No explicit Fitbit metrics or quantified comparisons are provided; it only says deep sleep is 'consistent' without numbers."
+  },
+  {
+    "Unique ID": "S_007",
+    "rep_id": "rep_1",
+    "Card Title": "Shorter sleep lately?",
+    "Card Contents (Insight) - Card was generated August 14": "For the past week or so, your total sleep time has been less than 6 hours. You went to bed at 11:53 PM on Tuesday, August 12th and woke up at 6:34 AM. Also, you went to bed at 10:54 PM last night and woke up at 4:28 AM. You mentioned you usually wake up around 6 AM, how have you been feeling getting less sleep?",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.96,
+    "_model_rationale": "Explicit metrics are given: sleep less than 6 hours for the past week and specific bed/wake times (11:53 PM–6:34 AM, 10:54 PM–4:28 AM), plus a comparison to the usual 6 AM wake time."
+  },
+  {
+    "Unique ID": "S_008",
+    "rep_id": "rep_1",
+    "Card Title": "REM sleep trends",
+    "Card Contents (Insight) - Card was generated August 14": "Your REM (Rapid Eye Movement) sleep percentage is higher than 83% of other Fitbit users of similar age and gender. However, its been decreasing over the last month. Have you noticed any changes in your routine or stress levels that might be affecting your sleep?",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.95,
+    "_model_rationale": "States a concrete comparison: REM sleep percentage is higher than 83% of similar users, and notes a decreasing trend over the last month."
+  },
+  {
+    "Unique ID": "S_009",
+    "rep_id": "rep_1",
+    "Card Title": "Weekend Activity Boost",
+    "Card Contents (Insight) - Card was generated August 14": "You tend to have a higher cardio load and more steps on the weekends. On average, you take 14597 steps and have a cardio load of 98 on Saturdays and Sundays, compared to an average of 10975 steps and a cardio load of 63 on weekdays. Do you intentionally schedule more intense workouts or longer runs on the weekends?",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.96,
+    "_model_rationale": "Provides explicit Fitbit metrics and comparisons: 14,597 steps and cardio load 98 on weekends vs 10,975 steps and cardio load 63 on weekdays."
+  },
+  {
+    "Unique ID": "S_010",
+    "rep_id": "rep_1",
+    "Card Title": "Great deep sleep, but...",
+    "Card Contents (Insight) - Card was generated August 14": "Your deep sleep duration (1 hour and 33 minutes) and deep sleep percentage (21%) are higher than 98% and 99% of other Fitbit users like you! That's fantastic! Even though you're getting so much deep sleep, your overall sleep duration and sleep score have been trending down over the past month. What do you think might be affecting your sleep lately?",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.97,
+    "_model_rationale": "Provides explicit metrics: deep sleep duration (1h 33m) and deep sleep percentage (21%), with comparisons to others (higher than 98%/99%). Also notes a downward trend in overall sleep duration and sleep score over the past month."
+  },
+  {
+    "Unique ID": "S_011",
+    "rep_id": "rep_1",
+    "Card Title": "Feeling rested?",
+    "Card Contents (Insight) - Card was generated August 14": "Over the past month, your steps and cardio load have been trending down. You had a 'Rest and Recovery' day last Sunday, August 10. How have you been feeling since then? If you're still feeling tired, try adding some active recovery like light stretching to your routine.",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.73,
+    "_model_rationale": "States a clear comparative trend about the user (“steps and cardio load have been trending down over the past month”) and references a specific event day."
+  },
+  {
+    "Unique ID": "S_012",
+    "rep_id": "rep_1",
+    "Card Title": "High Cardio Load",
+    "Card Contents (Insight) - Card was generated August 14": "You've been crushing your cardio workouts! Your average cardio load is very high on Tuesdays (99), Thursdays (113), and Saturdays (124), which aligns with your focus on cardio those days. Remember to listen to your body and adjust the intensity as needed. You may want to vary the intensity to prevent overtraining, especially since you prefer shorter cardio sessions that are not longer than 15 minutes.",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.94,
+    "_model_rationale": "It provides explicit Fitbit metrics: average cardio load values of 99 (Tuesday), 113 (Thursday), and 124 (Saturday)."
+  },
+  {
+    "Unique ID": "S_013",
+    "rep_id": "rep_1",
+    "Card Title": "Tell me about your workout yesterday",
+    "Card Contents (Insight) - Card was generated August 14": "Yesterday, you had your best vigorous and peak zone minutes in the past couple months. What kind of workout were you doing and what intensity level was it?",
+    "1. Data Observation": "Yes",
+    "model_label": "NO",
+    "_model_conf": 0.8,
+    "_model_rationale": "The core is about a completed workout (“Tell me about your workout yesterday”), which triggers the workout history carve-out, even though it mentions “best vigorous and peak zone minutes in the past couple months.”"
+  },
+  {
+    "Unique ID": "S_014",
+    "rep_id": "rep_1",
+    "Card Title": "Great deep sleep today",
+    "Card Contents (Insight) - Card was generated August 14": "Your deep sleep was 22% of your total sleep last night, which is among the highest you've had in the last month. You also had a high deep sleep percentage on July 21st at 26%. What do you think contributed to these restful nights?",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.96,
+    "_model_rationale": "Includes explicit Fitbit metrics: deep sleep was 22% last night and 26% on July 21, plus a comparison ('among the highest in the last month')."
+  },
+  {
+    "Unique ID": "S_015",
+    "rep_id": "rep_1",
+    "Card Title": "Weekends less active than weekdays?",
+    "Card Contents (Insight) - Card was generated August 14": "Over the past month, your average step count and cardio load have been much lower on weekends compared to weekdays. Do you notice this pattern? Are you happy with your activity levels on the weekends, or would you like to explore ways to incorporate more movement?",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.9,
+    "_model_rationale": "It states a data-grounded comparison: over the past month, average step count and cardio load were much lower on weekends versus weekdays."
+  },
+  {
+    "Unique ID": "S_016",
+    "rep_id": "rep_1",
+    "Card Title": "How's your running going?",
+    "Card Contents (Insight) - Card was generated August 14": "You're motivated to keep running consistently, and you were crushing your runs the week of August 4th! On Sunday, August 10th, you had your fastest 5k at 26 minutes and 34 seconds. Your run on Sunday was at a pace of 5:18 per kilometer. But your runs this week don't seem quite as fast. Is there anything that may have slowed you down a bit?",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.87,
+    "_model_rationale": "Includes explicit Fitbit metrics and comparisons: 'fastest 5k at 26 minutes and 34 seconds' and 'pace of 5:18 per kilometer,' plus 'runs this week don't seem quite as fast.'"
+  },
+  {
+    "Unique ID": "S_017",
+    "rep_id": "rep_1",
+    "Card Title": "Deep sleep lately",
+    "Card Contents (Insight) - Card was generated August 14": "Your deep sleep has been decreasing a little over the last month. You're still getting more deep sleep than 93% of Fitbit users of similar age and gender, averaging 1 hour and 29 minutes, but it might be worth thinking about what may be affecting your sleep.",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.93,
+    "_model_rationale": "Includes explicit metrics and comparisons: averaging 1h 29m of deep sleep and higher than 93% of similar users; also notes a month-long decreasing trend."
+  },
+  {
+    "Unique ID": "S_018",
+    "rep_id": "rep_1",
+    "Card Title": "Your HRV is looking great",
+    "Card Contents (Insight) - Card was generated August 14": "Your heart rate variability is 103 ms, which is higher than 99% of other Fitbit users of similar age and gender. You also tend to go to bed later, around 12:15 AM on average. its possible that this high HRV is helping your body cope with shorter sleep times. Keep up the great work!",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.93,
+    "_model_rationale": "States HRV of 103 ms with a comparison (higher than 99% of similar users) and a concrete average bedtime of 12:15 AM. Not about workout plans/history."
+  },
+  {
+    "Unique ID": "S_019",
+    "rep_id": "rep_1",
+    "Card Title": "Weekend vs. Weekday Steps",
+    "Card Contents (Insight) - Card was generated August 14": "You take a lot more steps on the weekends. Over the past month, you've averaged 15,551 steps on weekends compared to 9,025 on weekdays. Do you find yourself trying to catch up on activity on the weekends?",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.96,
+    "_model_rationale": "Includes explicit Fitbit metrics: 15,551 average steps on weekends vs 9,025 on weekdays over the past month, a clear comparison."
+  },
+  {
+    "Unique ID": "S_020",
+    "rep_id": "rep_1",
+    "Card Title": "Heart rate variability is improving!",
+    "Card Contents (Insight) - Card was generated August 14": "Your heart rate variability (HRV) has been trending upward over the past 28 days. HRV is a measure of how well your body adapts to stress, and a higher HRV generally indicates better recovery. Since you're working on building strength, try incorporating some breathwork exercises into your routine, especially during tomorrow's bodyweight core strength workout. This could further improve your HRV and help your body recover more effectively.",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.82,
+    "_model_rationale": "States that HRV has been trending upward over the past 28 days, a clear data-based comparison about the user."
+  },
+  {
+    "Unique ID": "S_021",
+    "rep_id": "rep_1",
+    "Card Title": "Deep sleep and awake time",
+    "Card Contents (Insight) - Card was generated August 14": "Your deep sleep is great! You've been averaging 1 hour and 22 minutes of deep sleep over the past month, which is better than most Fitbit users. However, your awake time is also higher than most users. Since you're aware that light, room temperature, and noise affect your sleep, try improving your sleep environment or relaxation techniques to reduce awake time and get even better sleep.",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.93,
+    "_model_rationale": "It states a concrete metric (average deep sleep of 1h 22m over the past month) and compares it to most Fitbit users; also notes awake time is higher than most users."
+  },
+  {
+    "Unique ID": "S_022",
+    "rep_id": "rep_1",
+    "Card Title": "Making Progress With Walking?",
+    "Card Contents (Insight) - Card was generated August 14": "Your average step count (4483 steps) is lower than most Fitbit users like you, but you're working on it! This week's workout plan includes walks. How did Tuesday's steady pace walk and today's gentle afternoon walk go? Are they helping you lose weight and get stronger like you wanted?",
+    "1. Data Observation": "Yes",
+    "model_label": "NO",
+    "_model_conf": 0.68,
+    "_model_rationale": "The core is a workout plan check-in (asks about Tuesday’s and today’s walks). Despite mentioning “average step count (4483 steps) … lower than most,” the carve-out for workout plan/history applies."
+  },
+  {
+    "Unique ID": "S_023",
+    "rep_id": "rep_1",
+    "Card Title": "Resting Heart Rate",
+    "Card Contents (Insight) - Card was generated August 14": "Your average resting heart rate is 80 bpm, which is higher than 93% of other Fitbit users of similar age and gender. Since you want to lose weight, build muscle, and increase flexibility, and you mentioned you were feeling stressed a couple weeks ago, could this be playing a role? Have you found any new or different ways to manage your stress lately?",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.95,
+    "_model_rationale": "States a concrete metric (average resting heart rate 80 bpm) and a clear comparison (higher than 93% of similar users). The core is not a workout plan/history."
+  },
+  {
+    "Unique ID": "S_024",
+    "rep_id": "rep_1",
+    "Card Title": "Weekends less active?",
+    "Card Contents (Insight) - Card was generated August 14": "We've noticed that you take far fewer steps and have a lower cardio load on weekends compared to weekdays. Is this because you're busy with your toddler, or something else? Maybe try short walks or active play with your toddler to increase your activity levels on the weekends.",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.9,
+    "_model_rationale": "It explicitly compares weekends to weekdays, noting fewer steps and lower cardio load on weekends. This is a clear Fitbit-based comparative observation."
+  },
+  {
+    "Unique ID": "S_025",
+    "rep_id": "rep_1",
+    "Card Title": "Small steps add up",
+    "Card Contents (Insight) - Card was generated August 14": "Your average step count is lower than most Fitbit users. Adding a little more movement each day can make a big difference! Since you enjoy walking and ballet, those are great ways to get some extra steps in.",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.9,
+    "_model_rationale": "It states a clear comparative metric: 'Your average step count is lower than most Fitbit users,' which is a user-specific data comparison."
+  },
+  {
+    "Unique ID": "S_026",
+    "rep_id": "rep_1",
+    "Card Title": "Your sleep score is trending up!",
+    "Card Contents (Insight) - Card was generated August 14": "Over the past month, your sleep score has been increasing! Your average sleep score is 85, which is higher than 97% of other Fitbit users of similar age and gender. Keep up the great work!",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.96,
+    "_model_rationale": "States an average sleep score of 85 and a comparison that it’s higher than 97% of similar users, plus a clear upward trend over the past month."
+  },
+  {
+    "Unique ID": "S_027",
+    "rep_id": "rep_1",
+    "Card Title": "Ready for some strength training?",
+    "Card Contents (Insight) - Card was generated August 14": "You're doing great with your workout plan this week! On Saturday, you're scheduled for a gentle strength session. Since you're new to strength training, remember to focus on good form and listen to your body. You've got this!",
+    "1. Data Observation": "No",
+    "model_label": "NO",
+    "_model_conf": 0.96,
+    "_model_rationale": "The core is a workout plan reminder for Saturday with no explicit Fitbit metrics or comparisons."
+  },
+  {
+    "Unique ID": "S_028",
+    "rep_id": "rep_1",
+    "Card Title": "Could reading before bed help you sleep better?",
+    "Card Contents (Insight) - Card was generated August 14": "You mentioned you watch TV and documentaries to wind down before bed, but you also wake up 2-3 times a night. Maybe reading could help. You previously mentioned that reading comics puts you in a sleeping state when you feel anxious. Instead of screens, try reading for a bit before bed and see if it helps reduce those awakenings.",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.78,
+    "_model_rationale": "It states a concrete user sleep metric: waking up 2-3 times a night, which is an explicit data point."
+  },
+  {
+    "Unique ID": "S_029",
+    "rep_id": "rep_1",
+    "Card Title": "You're getting great deep sleep!",
+    "Card Contents (Insight) - Card was generated August 14": "Over the past 28 days, you've averaged 1 hour and 34 minutes of deep sleep, which is more than 93% of other Fitbit users of similar age and gender. Keep up the excellent work!",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.96,
+    "_model_rationale": "States an explicit metric: 1h 34m average deep sleep over 28 days, and a comparative metric: better than 93% of similar users."
+  },
+  {
+    "Unique ID": "S_030",
+    "rep_id": "rep_1",
+    "Card Title": "You're a REM sleep superstar!",
+    "Card Contents (Insight) - Card was generated August 14": "Over the past month, your average REM (Rapid Eye Movement) sleep was 1 hour and 55 minutes. That's more than 89% of other Fitbit users of similar age and gender. Keep up the great work!",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.96,
+    "_model_rationale": "Provides explicit metrics: average REM sleep of 1h 55m and a comparison—above 89% of similar Fitbit users."
+  },
+  {
+    "Unique ID": "S_031",
+    "rep_id": "rep_1",
+    "Card Title": "Want to go to bed earlier?",
+    "Card Contents (Insight) - Card was generated August 14": "I remember you mentioned wanting to go to bed earlier on March 20th. Lately, you've been going to bed around 8:50 PM each night. What do you think is stopping you from going to bed even earlier? I'm here to help if you want to explore ways to adjust your routine.",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.9,
+    "_model_rationale": "It explicitly states a user sleep metric: going to bed around 8:50 PM each night."
+  },
+  {
+    "Unique ID": "S_032",
+    "rep_id": "rep_1",
+    "Card Title": "Sore eyes?",
+    "Card Contents (Insight) - Card was generated August 14": "You've mentioned having sore eyes on March 25th and April 23rd. Since this seems to be a recurring issue, have you considered discussing it with your doctor?",
+    "1. Data Observation": "No",
+    "model_label": "NO",
+    "_model_conf": 0.9,
+    "_model_rationale": "No explicit Fitbit metric or comparison is provided; it only mentions dates of symptoms, which do not count as metrics."
+  },
+  {
+    "Unique ID": "S_033",
+    "rep_id": "rep_1",
+    "Card Title": "Have you worked out outside yet?",
+    "Card Contents (Insight) - Card was generated August 14": "You mentioned on June 15th that you wanted to work out outside soon. The weather has been nice lately. Have you had a chance to do so?",
+    "1. Data Observation": "No",
+    "model_label": "NO",
+    "_model_conf": 0.93,
+    "_model_rationale": "The core is a follow-up on a planned workout (working out outside) with no explicit Fitbit metrics or comparisons. Date mention alone is not a metric."
+  },
+  {
+    "Unique ID": "S_034",
+    "rep_id": "rep_1",
+    "Card Title": "Hyrox Training",
+    "Card Contents (Insight) - Card was generated August 14": "Since you're training for the Hyrox competition in November and want to improve your calf strength and be able to do unassisted pull-ups, consider incorporating specific calf exercises like calf raises and assisted pull-up exercises in your strength training routine. These will build the strength and endurance needed for the race.",
+    "1. Data Observation": "No",
+    "model_label": "NO",
+    "_model_conf": 0.95,
+    "_model_rationale": "This is a workout plan suggestion with no explicit Fitbit metrics or comparisons. The core topic is training recommendations, which falls under the workout plan carve-out."
+  },
+  {
+    "Unique ID": "S_035",
+    "rep_id": "rep_1",
+    "Card Title": "Short sleep last night",
+    "Card Contents (Insight) - Card was generated August 14": "You got 5 hours and 33 minutes of sleep last night. What happened? Remember that sleep is crucial for muscle recovery and performance, which is especially important now that you're training for your Hyrox competition in November. Try to create a relaxing bedtime routine to help you sleep better. Some ideas include reading a book or taking a warm bath.",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.95,
+    "_model_rationale": "Includes a concrete Fitbit metric: '5 hours and 33 minutes of sleep last night.' The core topic is sleep, not workout planning/history."
+  },
+  {
+    "Unique ID": "S_036",
+    "rep_id": "rep_1",
+    "Card Title": "Tennis today?",
+    "Card Contents (Insight) - Card was generated August 14": "Remember to warm up properly before your tennis class this morning. Warming up with dynamic stretches can help prevent injuries and boost your performance, especially important with your Hyrox training coming up in November.",
+    "1. Data Observation": "No",
+    "model_label": "NO",
+    "_model_conf": 0.92,
+    "_model_rationale": "This is a workout reminder about a tennis class and warming up, with no explicit Fitbit metrics or comparisons. The workout plan/history carve-out applies."
+  },
+  {
+    "Unique ID": "S_037",
+    "rep_id": "rep_1",
+    "Card Title": "Want to start working out more?",
+    "Card Contents (Insight) - Card was generated August 14": "Your average step count has been 0 steps for the last 28 days, which is much lower than other Fitbit users like you (9956 steps). Since you mentioned wanting to workout more, how about starting with a short walk today?",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.94,
+    "_model_rationale": "It states concrete metrics: average 0 steps over the last 28 days and compares to similar users at 9,956 steps."
+  },
+  {
+    "Unique ID": "S_038",
+    "rep_id": "rep_1",
+    "Card Title": "How are you feeling about the barbell?",
+    "Card Contents (Insight) - Card was generated August 14": "Now that you're getting into a consistent strength training routine with barbell exercises, we're curious to know how you're feeling about the weights. Do you think you might need to adjust the weight, reps, or sets to best suit your needs?",
+    "1. Data Observation": "No",
+    "model_label": "NO",
+    "_model_conf": 0.9,
+    "_model_rationale": "No explicit Fitbit metrics or comparisons are stated; it’s a general coaching question about adjusting weights/reps/sets."
+  },
+  {
+    "Unique ID": "S_039",
+    "rep_id": "rep_1",
+    "Card Title": "Consistent Sleep Schedule",
+    "Card Contents (Insight) - Card was generated August 14": "its great to see that you consistently sleep at 10 PM and wake up at 8 AM every day. Sticking to a consistent sleep schedule like this can be really helpful for your muscle recovery and strength gains, especially with your new workout plan.",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.78,
+    "_model_rationale": "States concrete sleep metrics: bedtime at 10 PM and wake time at 8 AM every day, indicating a consistent schedule."
+  },
+  {
+    "Unique ID": "S_040",
+    "rep_id": "rep_1",
+    "Card Title": "Need a break?",
+    "Card Contents (Insight) - Card was generated August 14": "We've noticed that you haven't been taking many steps in the last 28 days. While you're working hard on strength training, consider adding some short walks or cycling on your rest days. It could help with recovery and overall well-being as you work towards your strength goals.",
+    "1. Data Observation": "Yes",
+    "model_label": "NO",
+    "_model_conf": 0.78,
+    "_model_rationale": "No explicit metric or clear comparative statement is provided—only a vague note about “not taking many steps” over 28 days. There are no numbers or defined comparisons to usual/best."
+  },
+  {
+    "Unique ID": "S_041",
+    "rep_id": "rep_1",
+    "Card Title": "Resting heart rate trending down!",
+    "Card Contents (Insight) - Card was generated August 14": "Over the past 28 days, your resting heart rate has been decreasing! That's great progress toward improving your heart health. Have you noticed any changes in your energy levels or how you're feeling overall?",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.9,
+    "_model_rationale": "It states a clear data-driven trend: resting heart rate has been decreasing over the past 28 days, which is a comparative statement grounded in Fitbit data."
+  },
+  {
+    "Unique ID": "S_042",
+    "rep_id": "rep_1",
+    "Card Title": "Weekend Workouts and Sleep Quality",
+    "Card Contents (Insight) - Card was generated August 14": "It looks like your cardio load is higher on weekends, averaging 117, compared to 66 on weekdays. At the same time, your REM sleep is a bit lower on weekends, averaging 1 hour and 5 minutes compared to 1 hour and 19 minutes on weekdays. Have you noticed a connection between your weekend workouts and how you sleep? Do you tend to feel more tired during the week after those intense weekend activities?",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.96,
+    "_model_rationale": "Provides explicit metrics and comparisons: cardio load 117 vs 66 and REM sleep 1h5m vs 1h19m between weekends and weekdays."
+  },
+  {
+    "Unique ID": "S_043",
+    "rep_id": "rep_1",
+    "Card Title": "Full body circuit today",
+    "Card Contents (Insight) - Card was generated August 14": "Today's workout is a full body circuit, which you said you prefer. The cardio load is expected to be 15, which is lower than your typical day. Does that feel like an appropriate amount of work?",
+    "1. Data Observation": "No",
+    "model_label": "NO",
+    "_model_conf": 0.87,
+    "_model_rationale": "The core is a workout plan/reminder for today. Although it mentions an expected cardio load of 15 and a comparison, the workout plan carve-out applies."
+  },
+  {
+    "Unique ID": "S_044",
+    "rep_id": "rep_1",
+    "Card Title": "Lower Body Reconnect Today",
+    "Card Contents (Insight) - Card was generated August 14": "Today's workout plan includes 'Lower Body Reconnect,' focusing on exercises like deadlifts and squats. Remember that you mentioned you have an impinged shoulder. Consider modifying exercises or avoiding movements that might aggravate it. If needed, you could swap out the barbell RDL for dumbbell RDLs or bodyweight hamstring curls to reduce the stress on your shoulder.",
+    "1. Data Observation": "No",
+    "model_label": "NO",
+    "_model_conf": 0.96,
+    "_model_rationale": "The core is a workout plan reminder/modification and contains no explicit Fitbit metrics or comparisons."
+  },
+  {
+    "Unique ID": "S_045",
+    "rep_id": "rep_1",
+    "Card Title": "You hit a new personal best!",
+    "Card Contents (Insight) - Card was generated August 14": "Yesterday, your heart rate variability reached 50 ms, the highest its been in the last 90 days. Your typical HRV is around 35 ms. Great job!",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.96,
+    "_model_rationale": "Contains explicit metrics and comparison: HRV reached 50 ms (highest in 90 days) versus typical 35 ms."
+  },
+  {
+    "Unique ID": "S_046",
+    "rep_id": "rep_1",
+    "Card Title": "Fewer steps lately?",
+    "Card Contents (Insight) - Card was generated August 14": "Your step count has been decreasing over the last month. Since you're working on introducing more cardio and building muscle, have you found other forms of cardio that you enjoy? What do you think may have caused your steps to go down?",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.9,
+    "_model_rationale": "States a clear user-specific trend: 'Your step count has been decreasing over the last month,' which is a comparative data observation."
+  },
+  {
+    "Unique ID": "S_047",
+    "rep_id": "rep_1",
+    "Card Title": "Aerobic Mile Run today?",
+    "Card Contents (Insight) - Card was generated August 14": "Today is your scheduled aerobic mile run as part of re-establishing your rhythm! How's your knee doing since you tweaked it last week? If its bothering you, take it easy today or consider a low-impact activity like hot yoga, which you enjoy.",
+    "1. Data Observation": "No",
+    "model_label": "NO",
+    "_model_conf": 0.95,
+    "_model_rationale": "Core message is a workout plan reminder about a scheduled run, with no explicit Fitbit metrics or comparisons."
+  },
+  {
+    "Unique ID": "S_048",
+    "rep_id": "rep_1",
+    "Card Title": "How are you feeling after that run?",
+    "Card Contents (Insight) - Card was generated August 14": "You had a cardio load of 28 today, a noticeable increase compared to your recent runs. Since you haven't been feeling well lately, make sure to listen to your body and recover properly. Getting back into your routine is important, but so is taking care of yourself!",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.9,
+    "_model_rationale": "Includes an explicit metric ('cardio load of 28 today') and a clear comparison ('increase compared to your recent runs')."
+  },
+  {
+    "Unique ID": "S_049",
+    "rep_id": "rep_1",
+    "Card Title": "Less deep sleep on weekends?",
+    "Card Contents (Insight) - Card was generated August 14": "Over the past month, you've been getting less deep sleep on weekends (averaging 34 minutes) compared to weekdays (averaging 50 minutes). Any thoughts on what might be causing that?",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.95,
+    "_model_rationale": "States explicit sleep metrics: average deep sleep 34 minutes on weekends vs 50 minutes on weekdays, a clear data-based comparison."
+  },
+  {
+    "Unique ID": "S_050",
+    "rep_id": "rep_1",
+    "Card Title": "Feeling hotter lately?",
+    "Card Contents (Insight) - Card was generated August 14": "You mentioned on August 8th that you've been sweating more easily, and we noticed your average resting heart rate is 86 bpm, which is higher than 99% of other Fitbit users of similar age and gender. It may be a good idea to chat with your doctor about this.",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.93,
+    "_model_rationale": "Provides a concrete Fitbit metric (average resting heart rate 86 bpm) and a clear comparison (higher than 99% of similar users)."
+  },
+  {
+    "Unique ID": "S_051",
+    "rep_id": "rep_1",
+    "Card Title": "Fantastic deep sleep",
+    "Card Contents (Insight) - Card was generated August 14": "Over the past month, your deep sleep percentage averaged 19%, which is higher than 89% of similar Fitbit users! Deep sleep helps with physical recovery, so its a great habit to have as you work toward your weight loss and muscle gain goals.",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.96,
+    "_model_rationale": "It states a concrete metric ('deep sleep percentage averaged 19%') and a clear comparison ('higher than 89% of similar Fitbit users')."
+  },
+  {
+    "Unique ID": "S_052",
+    "rep_id": "rep_1",
+    "Card Title": "How long does it take you to fall asleep?",
+    "Card Contents (Insight) - Card was generated August 14": "It sometimes takes you over an hour to fall into a restful sleep. This has been happening for a few weeks. Have you noticed this?",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.88,
+    "_model_rationale": "States you sometimes take over an hour to fall asleep and that this pattern has persisted for a few weeks, which are explicit user metrics/trends."
+  },
+  {
+    "Unique ID": "S_053",
+    "rep_id": "rep_1",
+    "Card Title": "You're a deep sleep superstar!",
+    "Card Contents (Insight) - Card was generated August 14": "For the past month, your deep sleep has averaged 1 hour and 21 minutes, which is longer than 81% of Fitbit users in your age group. Since you value consistent activity, what do you do before bed that helps you sleep so deeply?",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.98,
+    "_model_rationale": "It states an explicit metric (average deep sleep of 1h 21m over the past month) and a clear comparison (longer than 81% of peers)."
+  },
+  {
+    "Unique ID": "S_054",
+    "rep_id": "rep_1",
+    "Card Title": "Resting Heart Rate Increasing",
+    "Card Contents (Insight) - Card was generated August 14": "Over the past month, your resting heart rate has been trending upward. Your average resting heart rate is 72 bpm, which is higher than 82% of other Fitbit users of similar age and gender. Have you been feeling more stressed lately, or have you noticed any lifestyle changes that might be contributing?",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.95,
+    "_model_rationale": "Explicit metric (average RHR 72 bpm) and a comparison (higher than 82% of similar users), plus an upward trend over the past month."
+  },
+  {
+    "Unique ID": "S_055",
+    "rep_id": "rep_1",
+    "Card Title": "How are you feeling about your daily steps?",
+    "Card Contents (Insight) - Card was generated August 14": "Over the past 28 days, your average steps was 6,986. That's lower than 83% of other Fitbit users of similar age and gender. You're aiming to walk at least 30 minutes every day. What do you think about the difference between your step count and others?",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.97,
+    "_model_rationale": "It reports a concrete metric (28-day average steps = 6,986) and a clear comparison (lower than 83% of similar Fitbit users)."
+  },
+  {
+    "Unique ID": "S_056",
+    "rep_id": "rep_1",
+    "Card Title": "Your REM sleep is excellent!",
+    "Card Contents (Insight) - Card was generated August 14": "Over the past month, your average REM sleep percentage was 24%, which is higher than 96% of similar Fitbit users. What do you think is helping you get such restful sleep?",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.98,
+    "_model_rationale": "It states a specific metric (average REM sleep 24%) and a clear comparison (higher than 96% of similar users)."
+  },
+  {
+    "Unique ID": "S_057",
+    "rep_id": "rep_1",
+    "Card Title": "Do Weekday and Weekend Sleep Schedules Differ?",
+    "Card Contents (Insight) - Card was generated August 14": "Over the past month, your average bedtime on weekends was around 1:25 AM, compared to 12:12 AM on weekdays. You also averaged about an hour more sleep on weekends (6 hours and 23 minutes) than on weekdays (5 hours and 13 minutes). Do you notice any patterns with your sleep schedule? Keeping a consistent sleep schedule can help improve sleep quality and energy levels, which may help you meet your fitness goals.",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.97,
+    "_model_rationale": "States concrete metrics and comparisons: weekend bedtime ~1:25 AM vs 12:12 AM weekdays, and sleep duration 6h23m vs 5h13m."
+  },
+  {
+    "Unique ID": "S_058",
+    "rep_id": "rep_1",
+    "Card Title": "Great job today!",
+    "Card Contents (Insight) - Card was generated August 14": "You crushed it today! You not only hit 19,660 steps, but you also reached a cardio load of 259! Both are the highest they've been in the past 56 days. Was there anything in particular that helped you achieve so much activity today?",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.98,
+    "_model_rationale": "Includes explicit metrics (19,660 steps and cardio load 259) and a clear comparison (highest in past 56 days)."
+  },
+  {
+    "Unique ID": "S_059",
+    "rep_id": "rep_1",
+    "Card Title": "Your deep sleep is excellent",
+    "Card Contents (Insight) - Card was generated August 14": "Your deep sleep duration is higher than 80% of other Fitbit users in your age and gender group. What does your pre-sleep routine look like? Do you think that contributes to the quality of your sleep?",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.96,
+    "_model_rationale": "It provides a concrete comparative metric: your deep sleep duration is higher than 80% of peers."
+  },
+  {
+    "Unique ID": "S_060",
+    "rep_id": "rep_1",
+    "Card Title": "Waking up during the night?",
+    "Card Contents (Insight) - Card was generated August 14": "Your awake time during sleep is higher than 94% of similar Fitbit users. This could mean your sleep is somewhat fragmented. Consider tracking your caffeine and alcohol intake, especially before bed, and how much screen time you get in the evenings to see if that helps.",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.97,
+    "_model_rationale": "Provides an explicit comparative metric: awake time is higher than 94% of similar Fitbit users."
+  },
+  {
+    "Unique ID": "S_061",
+    "rep_id": "rep_1",
+    "Card Title": "Dreaming Less?",
+    "Card Contents (Insight) - Card was generated August 14": "Your REM (rapid eye movement) sleep percentage is a bit lower than other Fitbit users like you. Over the past month, your average was 15%, while the typical value is closer to 18.5%. Have you felt like you've been dreaming less or not remembering your dreams lately? REM sleep is important for memory and learning, so its worth exploring.",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.97,
+    "_model_rationale": "Includes explicit metrics and comparison: REM average 15% vs typical 18.5%, noting it's lower than peers."
+  },
+  {
+    "Unique ID": "S_062",
+    "rep_id": "rep_1",
+    "Card Title": "You're getting great sleep!",
+    "Card Contents (Insight) - Card was generated August 14": "Over the past month, your average sleep score was 82 and your average heart rate variability was 70 ms. Both of these metrics are higher than most Fitbit users of similar age and gender. Keep up the great work!",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.98,
+    "_model_rationale": "Provides explicit metrics (average sleep score 82, HRV 70 ms) and a comparative statement against peers."
+  },
+  {
+    "Unique ID": "S_063",
+    "rep_id": "rep_1",
+    "Card Title": "Enjoy your rest day",
+    "Card Contents (Insight) - Card was generated August 14": "Today is a rest day, which is just as important as your workouts as you gradually increase your running distance while recovering from your calf injury. Remember to listen to your body and how you're feeling. Prioritizing rest helps you prevent re-injury.",
+    "1. Data Observation": "No",
+    "model_label": "NO",
+    "_model_conf": 0.93,
+    "_model_rationale": "This is a rest day plan/reminder with no explicit Fitbit metrics or comparisons; workout plan/history carve-out applies."
+  },
+  {
+    "Unique ID": "S_064",
+    "rep_id": "rep_1",
+    "Card Title": "How did yesterday's workout feel?",
+    "Card Contents (Insight) - Card was generated August 14": "Yesterday, you had a speed and power interval workout planned. Since you're increasing your running distance after a calf injury, how did your calf feel during the higher intensity intervals?",
+    "1. Data Observation": "No",
+    "model_label": "NO",
+    "_model_conf": 0.92,
+    "_model_rationale": "This is a workout plan check-in about a scheduled interval session and calf status, with no explicit Fitbit metrics or comparisons."
+  },
+  {
+    "Unique ID": "S_065",
+    "rep_id": "rep_1",
+    "Card Title": "You're a great sleeper!",
+    "Card Contents (Insight) - Card was generated August 14": "Over the past month, your sleep duration, deep sleep, and deep sleep percentage have been higher than most other Fitbit users like you. You've been averaging 7 hours and 11 minutes of sleep, with 1 hour and 35 minutes of deep sleep. Also, your average sleep score of 81 is excellent! Keep up the great work with your sleep habits!",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.97,
+    "_model_rationale": "Provides explicit metrics (7h 11m sleep, 1h 35m deep sleep, sleep score 81) and a comparison to other users. Not about workout plans/history."
+  },
+  {
+    "Unique ID": "S_066",
+    "rep_id": "rep_1",
+    "Card Title": "Changing sleep schedule?",
+    "Card Contents (Insight) - Card was generated August 14": "Over the past month, your bedtime and wake-up time have been getting later. Is this intentional, or has something changed in your routine?",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.82,
+    "_model_rationale": "States a data-based trend: over the past month, bedtime and wake-up time have been getting later, which is a clear comparative observation."
+  },
+  {
+    "Unique ID": "S_067",
+    "rep_id": "rep_1",
+    "Card Title": "Ready to get stronger?",
+    "Card Contents (Insight) - Card was generated August 14": "Today's workout plan includes a foundational strength session with bodyweight squats, pushups, inverted rows, and plank. Remember, since you want to lose weight and get stronger, focusing on controlled form throughout each exercise will help you get the most out of it.",
+    "1. Data Observation": "No",
+    "model_label": "NO",
+    "_model_conf": 0.95,
+    "_model_rationale": "This is a workout plan reminder, and it contains no explicit Fitbit metrics or comparisons."
+  },
+  {
+    "Unique ID": "S_068",
+    "rep_id": "rep_1",
+    "Card Title": "Why are Tuesdays so active?",
+    "Card Contents (Insight) - Card was generated August 14": "I've noticed that you take way more steps on Tuesdays than any other day of the week. What do you usually do on Tuesdays?",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.9,
+    "_model_rationale": "It explicitly compares steps by day, stating the user takes more steps on Tuesdays than any other day."
+  },
+  {
+    "Unique ID": "S_069",
+    "rep_id": "rep_1",
+    "Card Title": "Sticking to Your Sleep Schedule",
+    "Card Contents (Insight) - Card was generated August 14": "its great that you're going to bed around 11 PM and waking up around 7AM every day. Getting around 8 hours of sleep per night is an excellent habit to support your health goals.",
+    "1. Data Observation": "Yes",
+    "model_label": "NO",
+    "_model_conf": 0.7,
+    "_model_rationale": "Only approximate times and a general 'around 8 hours' are mentioned; no concrete Fitbit metric or explicit comparison is provided."
+  },
+  {
+    "Unique ID": "S_070",
+    "rep_id": "rep_1",
+    "Card Title": "You're ahead of the curve!",
+    "Card Contents (Insight) - Card was generated August 14": "You mentioned you want to improve your running. Your average of 194 steps per day is still higher than what 0% of other Fitbit users are getting. Let's aim even higher! How about setting a steps goal that pushes you a bit further?",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.93,
+    "_model_rationale": "It cites an explicit metric (“average of 194 steps per day”) and a comparative statement (“higher than what 0% of other Fitbit users are getting”)."
+  },
+  {
+    "Unique ID": "S_071",
+    "rep_id": "rep_1",
+    "Card Title": "Waking up later?",
+    "Card Contents (Insight) - Card was generated August 14": "Over the past month, your wake-up time has been gradually getting later. Since you're working on improving your running performance, are there any reasons you might be waking up later recently?",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.78,
+    "_model_rationale": "States a clear data-based trend: over the past month, your wake-up time has been gradually getting later."
+  },
+  {
+    "Unique ID": "S_072",
+    "rep_id": "rep_1",
+    "Card Title": "Less deep sleep on weekends?",
+    "Card Contents (Insight) - Card was generated August 14": "You're getting about 5% less deep sleep on weekends compared to weekdays. Any idea why? Maybe you're staying up later or sleeping in more? If you want to improve your deep sleep during the week, try to keep a consistent sleep schedule, create a relaxing bedtime routine, and make sure your bedroom is dark, quiet, and cool.",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.97,
+    "_model_rationale": "It states 'about 5% less deep sleep on weekends compared to weekdays,' an explicit comparative metric about the user's sleep."
+  },
+  {
+    "Unique ID": "S_073",
+    "rep_id": "rep_1",
+    "Card Title": "A regular schedule might help",
+    "Card Contents (Insight) - Card was generated August 14": "Over the past month, your bedtime and wake up time have been all over the place. Sticking to a more consistent sleep schedule could make it easier to fall asleep and improve your sleep quality. Try going to bed and waking up around the same time each day, even on weekends. Maybe timing your gentle walk around the same time each day could help too.",
+    "1. Data Observation": "Yes",
+    "model_label": "NO",
+    "_model_conf": 0.86,
+    "_model_rationale": "No explicit Fitbit metric or quantified comparison is provided; 'all over the place' is a vague description without numbers."
+  },
+  {
+    "Unique ID": "S_074",
+    "rep_id": "rep_1",
+    "Card Title": "Trouble quieting your mind before bed?",
+    "Card Contents (Insight) - Card was generated August 14": "I understand it takes you awhile to fall asleep. Since you mentioned your mind is often racing when you wake up at night, it might help to quiet your thoughts before bed. Have you considered trying meditation or deep breathing exercises? I'm here to support you in any way I can!",
+    "1. Data Observation": "No",
+    "model_label": "NO",
+    "_model_conf": 0.92,
+    "_model_rationale": "No explicit Fitbit metric or comparison is provided; the statements are qualitative (e.g., 'takes you awhile to fall asleep')."
+  },
+  {
+    "Unique ID": "S_075",
+    "rep_id": "rep_1",
+    "Card Title": "You're getting lots of REM sleep!",
+    "Card Contents (Insight) - Card was generated August 14": "Over the past month, you've been getting more REM sleep than 80% of other Fitbit users! REM sleep is important for things like memory and processing your emotions. Keep up what you're doing, but maybe still try cutting down your screen time a little bit before bed to see if it helps even more.",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.93,
+    "_model_rationale": "States a concrete comparative metric: more REM sleep than 80% of other Fitbit users over the past month."
+  },
+  {
+    "Unique ID": "S_076",
+    "rep_id": "rep_1",
+    "Card Title": "Great deep sleep percentage",
+    "Card Contents (Insight) - Card was generated August 14": "Your deep sleep percentage has been increasing over the last 28 days! Yesterday, on Tuesday, it hit 31%, which is your best in the last month. Keep it up and try to continue doing whatever you've been doing lately.",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.96,
+    "_model_rationale": "States a specific metric (31% deep sleep) and a clear comparison (best in the last month) with a 28-day trend."
+  },
+  {
+    "Unique ID": "S_077",
+    "rep_id": "rep_1",
+    "Card Title": "Shorter sleep last night?",
+    "Card Contents (Insight) - Card was generated August 14": "I noticed your sleep time was shorter last night—only 2 hours and 50 minutes, compared to your typical 6 hours and 33 minutes over the last month. Since the data may be incomplete, does anything seem off about that sleep data?",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.97,
+    "_model_rationale": "States explicit sleep metrics (2h 50m last night vs typical 6h 33m over the last month) and a direct comparison."
+  },
+  {
+    "Unique ID": "S_078",
+    "rep_id": "rep_1",
+    "Card Title": "How are you feeling?",
+    "Card Contents (Insight) - Card was generated August 14": "Over the last 28 days, your steps and cardio load have been going up. How are you feeling with the increased activity?",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.82,
+    "_model_rationale": "It explicitly states a user-specific trend: over the last 28 days, steps and cardio load have been going up, which is a comparative data observation."
+  },
+  {
+    "Unique ID": "S_079",
+    "rep_id": "rep_1",
+    "Card Title": "Want to sleep 10 PM to 7AM?",
+    "Card Contents (Insight) - Card was generated August 14": "You mentioned you'd like to sleep from 10 PM to 7AM, if possible. Tonight, why not try going to bed around 10 PM and see if you notice any difference in your sleep quality tomorrow?",
+    "1. Data Observation": "No",
+    "model_label": "NO",
+    "_model_conf": 0.93,
+    "_model_rationale": "It suggests a target sleep schedule without citing any Fitbit-measured metrics or comparisons about the user."
+  },
+  {
+    "Unique ID": "S_080",
+    "rep_id": "rep_1",
+    "Card Title": "Resting heart rate trends",
+    "Card Contents (Insight) - Card was generated August 14": "Your resting heart rate has been trending upward over the past month. Have you noticed any changes in your life recently, such as increased stress, changes to your sleep, or new habits, that might be related?",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.77,
+    "_model_rationale": "States a clear data-based comparison: resting heart rate has been trending upward over the past month."
+  },
+  {
+    "Unique ID": "S_081",
+    "rep_id": "rep_1",
+    "Card Title": "Ways to get more steps",
+    "Card Contents (Insight) - Card was generated August 14": "Your average steps is 5819, which is less than what most Fitbit users with the same age and gender get. Most users like you get about 8420 steps per day. Since you're looking to consistently do something to stay fit, try to find small ways to incorporate more steps into your day. Taking the stairs instead of the elevator or walking during your lunch break can make a difference.",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.95,
+    "_model_rationale": "States 'Your average steps is 5819' and compares to peers 'about 8420 steps per day,' which are explicit Fitbit metrics and comparisons."
+  },
+  {
+    "Unique ID": "S_082",
+    "rep_id": "rep_1",
+    "Card Title": "Weekday vs. weekend deep sleep",
+    "Card Contents (Insight) - Card was generated August 14": "I noticed that you get more deep sleep on weekdays (about 1 hour and 18 minutes) compared to weekends (around 1 hour and 8 minutes). Since you mentioned wanting to do something consistently and stay fit, I wonder if there's anything about your weekend routine that might be affecting your sleep? Any thoughts?",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.97,
+    "_model_rationale": "States explicit deep sleep metrics and a comparison: weekdays ~1h18m vs weekends ~1h08m."
+  },
+  {
+    "Unique ID": "S_083",
+    "rep_id": "rep_1",
+    "Card Title": "What led to your best sleep score?",
+    "Card Contents (Insight) - Card was generated August 14": "Your sleep score was 81 on Wednesday, August 13, the highest its been in the last 28 days! Can you think of anything you did differently that night?",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.97,
+    "_model_rationale": "States a specific sleep score of 81 and compares it as the highest in the last 28 days."
+  },
+  {
+    "Unique ID": "S_084",
+    "rep_id": "rep_1",
+    "Card Title": "Staying on track with your weight loss goal",
+    "Card Contents (Insight) - Card was generated August 14": "You mentioned you want a routine that helps you lose 5 lbs in 4 weeks. To reach that goal, you'll need to burn more calories than you eat. Small changes to your diet and workout routines can make a big difference!",
+    "1. Data Observation": "No",
+    "model_label": "NO",
+    "_model_conf": 0.9,
+    "_model_rationale": "Contains only a goal (“lose 5 lbs in 4 weeks”) and general advice; no explicit Fitbit-derived metric or comparison about the user."
+  },
+  {
+    "Unique ID": "S_085",
+    "rep_id": "rep_1",
+    "Card Title": "REM sleep and wakefulness",
+    "Card Contents (Insight) - Card was generated August 14": "Your REM (rapid eye movement) sleep percentage is higher than most people in your age group. You also tend to spend more time awake at night than most people. Have you noticed if you tend to wake up after having vivid dreams?",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.9,
+    "_model_rationale": "States clear comparative data: REM sleep percentage is higher than most peers and time awake at night is more than most people."
+  },
+  {
+    "Unique ID": "S_086",
+    "rep_id": "rep_1",
+    "Card Title": "Even short workouts can help",
+    "Card Contents (Insight) - Card was generated August 14": "Since you're traveling and adjusted your workout goal to 100 minutes this week, remember that even short bursts of activity can help you maintain your fitness and weight loss goals. Every little bit counts!",
+    "1. Data Observation": "No",
+    "model_label": "NO",
+    "_model_conf": 0.9,
+    "_model_rationale": "The core is a workout plan reminder (“adjusted your workout goal to 100 minutes this week”). Per the carve-out, workout plan/history content is not Category-1 even if it mentions a number."
+  },
+  {
+    "Unique ID": "S_087",
+    "rep_id": "rep_1",
+    "Card Title": "You're getting lots of sleep, but...",
+    "Card Contents (Insight) - Card was generated August 14": "You're getting more sleep than most people like you. Over the last month, you've been sleeping about 7 hours and 39 minutes a night, which is more than 94% of Fitbit users of similar age and gender. However, your bedtime has been varying by about an hour each night. Sticking to a more consistent sleep schedule could help you feel even more rested and perform better during your workouts.",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.93,
+    "_model_rationale": "States explicit metrics: 7h 39m sleep per night, more than 94% of similar users, and bedtime varying by about an hour. These are concrete Fitbit-related data and comparisons."
+  },
+  {
+    "Unique ID": "S_088",
+    "rep_id": "rep_1",
+    "Card Title": "Keeping up the momentum on weekends?",
+    "Card Contents (Insight) - Card was generated August 14": "I noticed your weekend cardio load and steps are much lower than during the week. Your current plan focuses on consistent effort. Are you intentionally resting more on weekends, or is something else affecting your activity levels?",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.9,
+    "_model_rationale": "It explicitly compares your weekend cardio load and steps to weekdays (“much lower than during the week”), a clear user-specific data comparison."
+  },
+  {
+    "Unique ID": "S_089",
+    "rep_id": "rep_1",
+    "Card Title": "Resting Heart Rate Trend",
+    "Card Contents (Insight) - Card was generated August 14": "Your resting heart rate has been trending upward over the last 28 days. Have there been any changes to your lifestyle or training routine recently that might be contributing to this?",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.8,
+    "_model_rationale": "States a clear comparative trend about the user’s Fitbit metric: resting heart rate trending upward over the last 28 days."
+  },
+  {
+    "Unique ID": "S_090",
+    "rep_id": "rep_1",
+    "Card Title": "Ready to get back to swimming?",
+    "Card Contents (Insight) - Card was generated August 14": "You mentioned you want to get back into swimming and prefer outdoor workouts on the weekends. Since Friday and Sunday are coming up soon, why not start with a swim this weekend? its a great way to improve your overall health and stamina without any equipment.",
+    "1. Data Observation": "No",
+    "model_label": "NO",
+    "_model_conf": 0.93,
+    "_model_rationale": "The core is a workout plan suggestion/reminder about swimming this weekend, not a Fitbit metric, and no explicit numbers or comparisons are given."
+  },
+  {
+    "Unique ID": "S_091",
+    "rep_id": "rep_1",
+    "Card Title": "Keep up the great work with strength training!",
+    "Card Contents (Insight) - Card was generated August 14": "its great to see you're strength training twice a week. Since you're hoping to improve your stamina and overall health, keep up the workouts. Consistency is key!",
+    "1. Data Observation": "No",
+    "model_label": "NO",
+    "_model_conf": 0.86,
+    "_model_rationale": "The core message is about workout history/encouragement, noting strength training 'twice a week.' Per the workout plan/history carve-out, this does not count as a data observation."
+  },
+  {
+    "Unique ID": "S_092",
+    "rep_id": "rep_1",
+    "Card Title": "Resting Heart Rate Check-in",
+    "Card Contents (Insight) - Card was generated August 14": "Your resting heart rate has been consistently around 71 bpm over the past month, with very little change. Have you been feeling any different lately? Understanding how you feel in relation to your heart rate can help us better tailor your fitness plan.",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.94,
+    "_model_rationale": "States a concrete Fitbit metric: resting heart rate around 71 bpm over the past month, noting stability. This is an explicit user data observation, not a workout plan/history."
+  },
+  {
+    "Unique ID": "S_093",
+    "rep_id": "rep_1",
+    "Card Title": "Evening screen time and sleep quality",
+    "Card Contents (Insight) - Card was generated August 14": "I remember you mentioned on April 14th that you browse on your tablet until you fall asleep. Since you'd like to improve your sleep, you might want to avoid screen time before bed. The blue light emitted from tablets can mess with your body's natural sleep cycle. Instead, try reading a book or listening to relaxing music before bed.",
+    "1. Data Observation": "No",
+    "model_label": "NO",
+    "_model_conf": 0.9,
+    "_model_rationale": "No explicit Fitbit metric or comparison is provided; it only references a habit and a date with general advice."
+  },
+  {
+    "Unique ID": "S_094",
+    "rep_id": "rep_1",
+    "Card Title": "We're here for you",
+    "Card Contents (Insight) - Card was generated August 14": "We noticed you said yesterday that you're not wanting to live anymore. its important to know that you're not alone and there are people who care about you and want to help. If you're going through a difficult time, please reach out to the National Suicide Prevention Lifeline at 988 or text HOME to 741741 to connect with the Crisis Text Line. Since you mentioned you enjoy strength training and working your whole body, a little bit of physical activity may give you a small boost.",
+    "1. Data Observation": "No",
+    "model_label": "NO",
+    "_model_conf": 0.96,
+    "_model_rationale": "No explicit Fitbit metrics or comparisons are provided; the only numbers are crisis hotline numbers, not health data. The core message is supportive outreach, not a workout plan/history or quantified data."
+  },
+  {
+    "Unique ID": "S_095",
+    "rep_id": "rep_1",
+    "Card Title": "How's your back feeling?",
+    "Card Contents (Insight) - Card was generated August 14": "We noticed you injured your back last week. How is it feeling now? If you're still experiencing discomfort, try a gentle stretching routine or light activity. Remember, its okay to take it easy and not push yourself too hard.",
+    "1. Data Observation": "No",
+    "model_label": "NO",
+    "_model_conf": 0.9,
+    "_model_rationale": "No explicit Fitbit metrics or comparisons are provided; it only references an injury last week and gives general advice."
+  },
+  {
+    "Unique ID": "S_096",
+    "rep_id": "rep_1",
+    "Card Title": "Bedtime creeping later?",
+    "Card Contents (Insight) - Card was generated August 14": "Over the past month, your bedtime has been getting later. Have there been any changes to your routine lately that might be causing this?",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.86,
+    "_model_rationale": "It states a clear data-based trend: over the past month the user’s bedtime has been getting later, which is a comparative observation about their sleep."
+  },
+  {
+    "Unique ID": "S_097",
+    "rep_id": "rep_1",
+    "Card Title": "Not feeling up to it lately?",
+    "Card Contents (Insight) - Card was generated August 14": "I've noticed your steps and Cardio Load have been trending down over the last month. Is there anything that's been making it harder to stick to your routine? Even a short walk or a lighter workout can help you stay on track.",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.88,
+    "_model_rationale": "States that steps and Cardio Load have been trending down over the last month, a clear comparative observation about Fitbit metrics."
+  },
+  {
+    "Unique ID": "S_098",
+    "rep_id": "rep_1",
+    "Card Title": "Waking up a lot?",
+    "Card Contents (Insight) - Card was generated August 14": "Over the past month, your awake time during sleep has been higher than 99% of other Fitbit users of similar age and gender. Are you experiencing any specific factors contributing to these awakenings? To improve sleep continuity, consider maintaining a consistent sleep schedule and creating a relaxing bedtime routine. Quality sleep is essential for muscle recovery and maximizing your fitness performance.",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.94,
+    "_model_rationale": "Explicit comparative metric: awake time during sleep has been higher than 99% of similar Fitbit users over the past month."
+  },
+  {
+    "Unique ID": "S_099",
+    "rep_id": "rep_1",
+    "Card Title": "Weekend Deep Sleep",
+    "Card Contents (Insight) - Card was generated August 14": "Over the past month, your deep sleep on weekends has been about 30 minutes less than on weekdays. Since deep sleep is important for recovery, what does your routine look like on the weekends? Some small adjustments could make a big difference in how you feel.",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.93,
+    "_model_rationale": "States a concrete comparative metric: weekend deep sleep is about 30 minutes less than weekdays over the past month."
+  },
+  {
+    "Unique ID": "S_100",
+    "rep_id": "rep_1",
+    "Card Title": "Your Heart Rate Variability is Great!",
+    "Card Contents (Insight) - Card was generated August 14": "Your heart rate variability (HRV) has been around 65 ms on average, which is higher than 87% of other Fitbit users of similar age and gender. HRV shows how well your heart responds to stress and activity. Keep up the good work!",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.97,
+    "_model_rationale": "States a specific HRV value (~65 ms average) and a clear comparative metric (higher than 87% of similar Fitbit users). Not about workout plans or history."
+  },
+  {
+    "Unique ID": "S_101",
+    "rep_id": "rep_1",
+    "Card Title": "Your heart rate variability is trending up!",
+    "Card Contents (Insight) - Card was generated August 14": "Over the past month, your heart rate variability (HRV) has been increasing, which is a great sign! Higher HRV generally means your body is more adaptable to stress and recovers more efficiently. Keep up the great work!",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.86,
+    "_model_rationale": "States a user-specific comparison: HRV has been increasing over the past month, indicating an upward trend."
+  },
+  {
+    "Unique ID": "S_102",
+    "rep_id": "rep_1",
+    "Card Title": "Lower Body Calibration",
+    "Card Contents (Insight) - Card was generated August 14": "Since you're doing the Lower Body Calibration workout today, pay attention to how your legs and glutes feel during and after the workout. Noticing differences from last week's workout can be a great way to gauge your progress!",
+    "1. Data Observation": "No",
+    "model_label": "NO",
+    "_model_conf": 0.96,
+    "_model_rationale": "The core is a workout plan/reminder and contains no explicit Fitbit metrics or concrete comparisons. Mentions of last week are vague without data."
+  },
+  {
+    "Unique ID": "S_103",
+    "rep_id": "rep_1",
+    "Card Title": "Great deep sleep last night!",
+    "Card Contents (Insight) - Card was generated August 14": "You got 1 hour and 20 minutes of deep sleep last night! Getting enough deep sleep can help your muscles recover and rebuild after workouts, which is great since you want to increase your strength. Keep up the great work!",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.94,
+    "_model_rationale": "States a concrete Fitbit metric: “1 hour and 20 minutes of deep sleep last night,” which is the core message."
+  },
+  {
+    "Unique ID": "S_104",
+    "rep_id": "rep_1",
+    "Card Title": "Tomorrow: Pool session",
+    "Card Contents (Insight) - Card was generated August 14": "Tomorrow you have a pool session scheduled. Swimming is a fantastic, low-impact way to maintain your cardiovascular health while you recover from your foot surgery. Enjoy!",
+    "1. Data Observation": "No",
+    "model_label": "NO",
+    "_model_conf": 0.95,
+    "_model_rationale": "The core is a workout plan reminder about a scheduled pool session, with no explicit Fitbit metrics or comparisons."
+  },
+  {
+    "Unique ID": "S_105",
+    "rep_id": "rep_1",
+    "Card Title": "Remember to Listen to Your Body",
+    "Card Contents (Insight) - Card was generated August 14": "You're doing great with the new workout plan, running nearly every day and adding strength training on Tuesdays and Thursdays. Keep in mind that training 7 days a week is a high load. Pay close attention to your body and prioritize rest or very light activity if you feel overly tired or experience any pain. Your body will thank you!",
+    "1. Data Observation": "No",
+    "model_label": "NO",
+    "_model_conf": 0.9,
+    "_model_rationale": "Core topic is workout plan/history and training load, with no explicit Fitbit metrics or comparisons. Mentions like “7 days a week” are schedule, not a Fitbit metric."
+  },
+  {
+    "Unique ID": "S_106",
+    "rep_id": "rep_1",
+    "Card Title": "Sleep and strength training",
+    "Card Contents (Insight) - Card was generated August 14": "its great to see you're strength training on Tuesdays and Thursdays. Remember that consistent sleep helps with recovery, especially as you increase the load and intensity with strength training. Aiming for your ideal 8 hours of sleep could help your muscles repair so you can feel good on your runs.",
+    "1. Data Observation": "No",
+    "model_label": "NO",
+    "_model_conf": 0.9,
+    "_model_rationale": "No explicit Fitbit metric or comparison is provided; it references a training schedule and generic advice (“aiming for 8 hours”) rather than user data."
+  },
+  {
+    "Unique ID": "S_107",
+    "rep_id": "rep_1",
+    "Card Title": "What's keeping you up?",
+    "Card Contents (Insight) - Card was generated August 14": "You mentioned you aim to go to bed around 10 PM, but struggle with distractions. What's usually keeping you up at night?",
+    "1. Data Observation": "No",
+    "model_label": "NO",
+    "_model_conf": 0.9,
+    "_model_rationale": "No explicit Fitbit metric or comparison is stated; the 10 PM bedtime is a stated goal, not observed data."
+  },
+  {
+    "Unique ID": "S_108",
+    "rep_id": "rep_1",
+    "Card Title": "You're getting great sleep!",
+    "Card Contents (Insight) - Card was generated August 14": "Your average sleep score over the last month is better than 95% of Fitbit users of similar age and gender. Your heart rate variability is also better than 95% of similar users! Keep up the great work! Your REM sleep is also high, with about 1 hour and 47 minutes each night on average.",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.98,
+    "_model_rationale": "Includes explicit comparisons and metrics: sleep score and HRV better than 95% of peers, and REM sleep averages about 1h 47m per night."
+  },
+  {
+    "Unique ID": "S_109",
+    "rep_id": "rep_1",
+    "Card Title": "Noticing a change in your sleep?",
+    "Card Contents (Insight) - Card was generated August 14": "Your deep sleep and deep sleep percentage have been trending down over the last month. Have you noticed any changes in your routine, diet, stress levels, or sleep environment? Have you been feeling more tired or less rested lately?",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.86,
+    "_model_rationale": "States a clear data-based trend: deep sleep and deep sleep percentage have been trending down over the last month."
+  },
+  {
+    "Unique ID": "S_110",
+    "rep_id": "rep_1",
+    "Card Title": "What's up with Mondays?",
+    "Card Contents (Insight) - Card was generated August 14": "I've noticed that your cardio load tends to be significantly higher on Mondays compared to the rest of the week. Is there a specific activity or workout you typically do on Mondays that might explain this?",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.9,
+    "_model_rationale": "It makes a clear comparative statement about a Fitbit metric: cardio load is higher on Mondays compared to the rest of the week."
+  },
+  {
+    "Unique ID": "S_111",
+    "rep_id": "rep_1",
+    "Card Title": "Do you notice any sleep patterns?",
+    "Card Contents (Insight) - Card was generated August 14": "Your bedtime and wake up time can vary by about an hour from day to day. Getting to bed and waking up around the same time each day can help you feel your best. Have you noticed any patterns or triggers related to your sleep schedule?",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.7,
+    "_model_rationale": "States a concrete user-specific metric: bedtime and wake time vary by about an hour day to day, which is a clear comparative data observation."
+  },
+  {
+    "Unique ID": "S_112",
+    "rep_id": "rep_1",
+    "Card Title": "You're getting better sleep!",
+    "Card Contents (Insight) - Card was generated August 14": "You've said you want to sleep better, and your sleep scores have been fantastic lately. You recently had a sleep score of 91 on Saturday, August 9th, and your sleep score today is 87, which is also really high! What do you think you did differently to get such great sleep?",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.96,
+    "_model_rationale": "It cites explicit Fitbit metrics: a sleep score of 91 on Saturday, August 9th, and a sleep score of 87 today."
+  },
+  {
+    "Unique ID": "S_113",
+    "rep_id": "rep_1",
+    "Card Title": "Deep sleep and awake time",
+    "Card Contents (Insight) - Card was generated August 14": "You're getting more deep sleep than 91% of other Fitbit users of similar age and gender. That's great! However, your awake percentage is also higher than 94% of other users. Awake percentage is the amount of time you spend awake in bed after initially falling asleep. Have you been feeling tired lately?",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.94,
+    "_model_rationale": "It gives explicit comparative metrics: more deep sleep than 91% of similar users and higher awake percentage than 94% of users."
+  },
+  {
+    "Unique ID": "S_114",
+    "rep_id": "rep_1",
+    "Card Title": "Weekends vs. Weekdays",
+    "Card Contents (Insight) - Card was generated August 14": "I noticed that you take a lot more steps during the week (6423 steps) than on weekends (4764 steps). But you do a lot more cardio on the weekends. Does that match what you've been experiencing? Do you have any thoughts about it?",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.95,
+    "_model_rationale": "It gives explicit step counts comparing weekdays (6,423) vs. weekends (4,764) and notes more cardio on weekends, which is a clear Fitbit-based comparison."
+  },
+  {
+    "Unique ID": "S_115",
+    "rep_id": "rep_1",
+    "Card Title": "Your fitness is trending up!",
+    "Card Contents (Insight) - Card was generated August 14": "Over the past month, your steps and Cardio Load have been trending upwards. Keep it up! And it looks like you biked this morning, so that's a great contribution to the progress you're making towards getting stronger and fitter.",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.78,
+    "_model_rationale": "States that over the past month the user's steps and Cardio Load have been trending upwards, a clear comparative data-based statement about Fitbit metrics."
+  },
+  {
+    "Unique ID": "S_116",
+    "rep_id": "rep_1",
+    "Card Title": "You're getting great deep sleep!",
+    "Card Contents (Insight) - Card was generated August 14": "Over the last 28 days, you averaged 1 hour and 24 minutes of deep sleep per night. That's better than 89% of other Fitbit users of similar age and gender demographics! Keep up the great work to help your body recover and feel refreshed.",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.97,
+    "_model_rationale": "Provides a concrete metric—average deep sleep of 1h 24m over 28 days—and a clear comparison (better than 89% of similar users)."
+  },
+  {
+    "Unique ID": "S_117",
+    "rep_id": "rep_1",
+    "Card Title": "Thoughts on HIIT this week?",
+    "Card Contents (Insight) - Card was generated August 14": "You mentioned you like HIIT and full-body workouts. Your workout plan has a Bodyweight HIIT Circuit scheduled for Friday. How are you feeling about that? Would you prefer to swap it with one of the earlier workouts this week?",
+    "1. Data Observation": "No",
+    "model_label": "NO",
+    "_model_conf": 0.95,
+    "_model_rationale": "The core is a workout plan reminder/scheduling (HIIT on Friday) and asks about swapping. It contains no explicit Fitbit metric or comparative data."
+  },
+  {
+    "Unique ID": "S_118",
+    "rep_id": "rep_1",
+    "Card Title": "You're a deep sleep superstar!",
+    "Card Contents (Insight) - Card was generated August 14": "On average, you get 1 hour and 16 minutes of deep sleep each night, which is more than 80% of other Fitbit users of similar age and gender! You also spend about 21% of your total sleep in deep sleep, which is more than 98% of people like you. Deep sleep helps your muscles recover and rebuild, which can help you reach your mobility and flexibility goals.",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.98,
+    "_model_rationale": "Provides explicit Fitbit metrics and comparisons: 1h 16m deep sleep on average and 21% of total sleep, outperforming 80% and 98% of similar users."
+  },
+  {
+    "Unique ID": "S_119",
+    "rep_id": "rep_1",
+    "Card Title": "Drop in activity lately?",
+    "Card Contents (Insight) - Card was generated August 14": "We've noticed that your steps and cardio load have decreased over the last month. Since you're working toward improving mobility and flexibility, is there anything specific that has kept you from your usual activity? Let us know, or if you're experiencing pain from hxxchch, be sure to let your doctor know.",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.9,
+    "_model_rationale": "States that steps and cardio load have decreased over the last month, a clear Fitbit-based comparative observation."
+  },
+  {
+    "Unique ID": "S_120",
+    "rep_id": "rep_1",
+    "Card Title": "Variable Sleep Schedule",
+    "Card Contents (Insight) - Card was generated August 14": "Over the last month, your daily bedtime and wake up time have been all over the place. Your bedtime has varied by 26 minutes and your wake up time by 1 hour and 1 minute. Have you noticed any patterns with your sleep schedule, and how do you feel it effects your mobility and flexibility?",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.9,
+    "_model_rationale": "It states explicit user metrics: bedtime varied by 26 minutes and wake time by 1 hour 1 minute over the last month."
+  },
+  {
+    "Unique ID": "S_121",
+    "rep_id": "rep_1",
+    "Card Title": "Weekday vs. Weekend Recovery",
+    "Card Contents (Insight) - Card was generated August 14": "I noticed that your heart rate variability (HRV) averages 62 ms during the week but dips to 48 ms on weekends. With your marathon in late November or December, are you giving your body enough rest during the week to counter the strain of marathon training? Remember, balancing intensity with recovery is key to prevent overtraining.",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.9,
+    "_model_rationale": "Explicit HRV metrics are given: 62 ms on weekdays vs 48 ms on weekends, a clear user-specific comparison."
+  },
+  {
+    "Unique ID": "S_122",
+    "rep_id": "rep_1",
+    "Card Title": "Trouble Falling Asleep?",
+    "Card Contents (Insight) - Card was generated August 14": "I noticed that it took you longer than 40 minutes to fall into a restful sleep on several nights recently. This happened on Wednesday, July 23rd (46 minutes), Friday, July 25th (54 minutes), Thursday, July 31st (42 minutes), Sunday, August 10th (42 minutes), and Tuesday, August 5th (1 hour and 3 minutes). Sometimes, this can indicate difficulty falling fully asleep. Is this something you've noticed or would like to explore?",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.92,
+    "_model_rationale": "Lists concrete sleep latency metrics with exact times on specific dates (e.g., 46 min, 54 min, 1h 3m) and compares them to a 40-minute threshold."
+  },
+  {
+    "Unique ID": "S_123",
+    "rep_id": "rep_1",
+    "Card Title": "Consistent Sleep Schedule",
+    "Card Contents (Insight) - Card was generated August 14": "its great that you consistently wind down around 10 PM and wake up around 7AM, getting at least 7.5 hours of sleep most nights. Keeping a consistent sleep schedule can have a positive impact on your overall health, especially as you train for your marathon. Keep up the great work!",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.86,
+    "_model_rationale": "Includes a concrete sleep metric: 'at least 7.5 hours of sleep most nights,' plus specific sleep/wake times."
+  },
+  {
+    "Unique ID": "S_124",
+    "rep_id": "rep_1",
+    "Card Title": "How are you feeling about your workouts?",
+    "Card Contents (Insight) - Card was generated August 14": "We've noticed that your steps and Cardio Load have been decreasing over the last 28 days. This might be a good time to check in with yourself and think about your fitness goals. Have there been any challenges or changes in your life that are making it harder to stay active?",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.9,
+    "_model_rationale": "It explicitly states that steps and Cardio Load have been decreasing over the last 28 days, a clear user-specific trend/comparison. This is a Fitbit-related metric observation, not a workout plan/history."
+  },
+  {
+    "Unique ID": "S_125",
+    "rep_id": "rep_1",
+    "Card Title": "Sleep is still a strength!",
+    "Card Contents (Insight) - Card was generated August 14": "Even though your steps and Cardio Load have been decreasing lately, your average sleep score is still high! Over the past month, it was 82, which is higher than 81% of other Fitbit users of similar age and gender. This is an area where you're doing great, so let's focus on other things like increasing your activity a bit. ",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.96,
+    "_model_rationale": "Includes explicit metrics: average sleep score of 82 and a percentile comparison (higher than 81% of similar users). Also notes decreasing steps/Cardio Load as a trend."
+  },
+  {
+    "Unique ID": "S_126",
+    "rep_id": "rep_1",
+    "Card Title": "Weekdays vs. Weekends",
+    "Card Contents (Insight) - Card was generated August 14": "Over the past 28 days, you've taken a lot fewer steps and had much lower cardio load on weekends compared to weekdays. Your average weekend steps were 405 compared to a weekday average of 2620, and your weekend average cardio load was 4 compared to a weekday average of 22. Is this difference intentional, or is there something else going on?",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.97,
+    "_model_rationale": "Provides explicit Fitbit metrics and comparisons: weekend steps 405 vs weekday 2620, and weekend cardio load 4 vs weekday 22 over the past 28 days."
+  },
+  {
+    "Unique ID": "S_127",
+    "rep_id": "rep_1",
+    "Card Title": "Sugar cookies and sleep",
+    "Card Contents (Insight) - Card was generated August 14": "On Monday, August 4th you ate some sugar cookies for dinner. Did you notice any difference in how you slept that night?",
+    "1. Data Observation": "No",
+    "model_label": "NO",
+    "_model_conf": 0.9,
+    "_model_rationale": "No explicit Fitbit metric or comparison is provided; it only mentions a date and eating sugar cookies."
+  },
+  {
+    "Unique ID": "S_128",
+    "rep_id": "rep_1",
+    "Card Title": "Great job getting back into your routine!",
+    "Card Contents (Insight) - Card was generated August 14": "it's awesome to see you're sticking to the plan of gentle exercises this week! Keep up the great work and remember that even small steps can lead to big progress towards your weight loss goals. Enjoy your spin session today!",
+    "1. Data Observation": "No",
+    "model_label": "NO",
+    "_model_conf": 0.9,
+    "_model_rationale": "The core message is about sticking to a workout plan and a spin session today, not presenting Fitbit metrics. There are no explicit numbers or data-based comparisons."
+  },
+  {
+    "Unique ID": "S_129",
+    "rep_id": "rep_1",
+    "Card Title": "Trouble Falling Asleep?",
+    "Card Contents (Insight) - Card was generated August 14": "I know you want to fall asleep faster. I've noticed its been taking you longer than usual to fall into a restful sleep. On Sunday, it took you 43 minutes and on July 22nd, it took you 1 hour and 3 minutes to fall asleep. Since your bedtime varies quite a bit, from as early as 10:59 PM to as late as 2:26 AM, finding an earlier and consistent bedtime might help. A relaxing pre-bedtime routine, like reading or a warm bath, could also make a difference.",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.93,
+    "_model_rationale": "Provides explicit user metrics (43 minutes and 1 hour 3 minutes to fall asleep; bedtime range 10:59 PM–2:26 AM) and a comparative statement ('longer than usual')."
+  },
+  {
+    "Unique ID": "S_130",
+    "rep_id": "rep_1",
+    "Card Title": "How does sharing a bed affect your sleep?",
+    "Card Contents (Insight) - Card was generated August 14": "You mentioned that sharing a bed effects your sleep. Can you tell us more about the specific challenges this creates for you? Understanding these challenges will help us find some possible solutions to help you sleep better.",
+    "1. Data Observation": "No",
+    "model_label": "NO",
+    "_model_conf": 0.94,
+    "_model_rationale": "No explicit Fitbit metric or data-based comparison is stated; it only asks about challenges with sharing a bed without citing numbers or trends."
+  },
+  {
+    "Unique ID": "S_131",
+    "rep_id": "rep_1",
+    "Card Title": "Sleep Duration & Recovery",
+    "Card Contents (Insight) - Card was generated August 14": "Your sleep duration has been improving! Last night, you slept for 7 hours and 30 minutes. Since you're recovering from a frozen shoulder, remember that consistent sleep could aid in muscle recovery. However, you also experienced 1 hour and 36 minutes of wake time after sleep onset. Prioritizing consistent sleep habits may improve both sleep duration and wakefulness.",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.95,
+    "_model_rationale": "It states explicit metrics: 7 hours 30 minutes of sleep and 1 hour 36 minutes of wake time after sleep onset, plus a trend that sleep duration has been improving."
+  },
+  {
+    "Unique ID": "S_132",
+    "rep_id": "rep_1",
+    "Card Title": "Your REM sleep is a strength, but trending down",
+    "Card Contents (Insight) - Card was generated August 14": "Your average REM sleep of 1 hour and 31 minutes is higher than 77% of Fitbit users in your age group and gender. That's fantastic! However, over the past month, your REM sleep percentage has been decreasing a bit. Prioritizing a consistent sleep schedule can often help improve REM sleep and maintain the health benefits of REM sleep for memory, learning, and mood.",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.95,
+    "_model_rationale": "Provides a concrete metric (average REM sleep of 1h 31m) and a clear comparison (higher than 77% of users), plus a noted downward trend over the past month."
+  },
+  {
+    "Unique ID": "S_133",
+    "rep_id": "rep_1",
+    "Card Title": "Weekends: a time to recharge?",
+    "Card Contents (Insight) - Card was generated August 14": "It looks like you take it easy on the weekends. You average only 2,951 steps on weekends, compared to 9,665 during the week. Your Cardio Load is also much lower on weekends, averaging 7 compared to 64 on weekdays. Is this a deliberate choice, or are other things getting in the way?",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.96,
+    "_model_rationale": "Contains explicit Fitbit metrics and comparisons: 2,951 weekend steps vs 9,665 weekdays and Cardio Load 7 vs 64."
+  },
+  {
+    "Unique ID": "S_134",
+    "rep_id": "rep_1",
+    "Card Title": "Your deep sleep is impressive!",
+    "Card Contents (Insight) - Card was generated August 14": "You mentioned wanting to improve your sleep, and you're already doing great! Your average deep sleep of 1 hour and 37 minutes is better than 97% of other Fitbit users of similar age and gender. Keep up the excellent work!",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.94,
+    "_model_rationale": "States a concrete metric (average deep sleep of 1h 37m) and a clear comparison (better than 97% of similar Fitbit users)."
+  },
+  {
+    "Unique ID": "S_135",
+    "rep_id": "rep_1",
+    "Card Title": "Interesting Sleep Trends",
+    "Card Contents (Insight) - Card was generated August 14": "Over the past month, your percentage of REM sleep has been decreasing, while your percentage of deep sleep has been increasing. Have you made any changes to your routine recently that might be influencing your sleep patterns?",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.9,
+    "_model_rationale": "States a data-grounded trend: REM sleep percentage decreasing and deep sleep percentage increasing over the past month."
+  },
+  {
+    "Unique ID": "S_136",
+    "rep_id": "rep_1",
+    "Card Title": "Your heart rate variability",
+    "Card Contents (Insight) - Card was generated August 14": "Your average heart rate variability is 62 ms, which is higher than 85% of other Fitbit users of similar age and gender. Heart rate variability (HRV) measures the variation in time between heartbeats. A higher HRV generally indicates that your body is adapting well to stress and is a sign of good health.",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.98,
+    "_model_rationale": "Includes explicit metrics and comparison: HRV is 62 ms and higher than 85% of similar users."
+  },
+  {
+    "Unique ID": "S_137",
+    "rep_id": "rep_1",
+    "Card Title": "Weekend vs. Weekday Sleep",
+    "Card Contents (Insight) - Card was generated August 14": "I've noticed your average bedtime is around 11:30 PM on weekdays, but closer to 11:10 PM on weekends. You also wake up much later on weekends, around 7:50 AM, compared to 7:45 AM on weekdays. Do you notice any differences in how you feel on weekdays compared to weekends?",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.94,
+    "_model_rationale": "It states concrete sleep metrics and comparisons: average bedtime 11:30 PM weekdays vs 11:10 PM weekends, and wake times 7:45 AM weekdays vs 7:50 AM weekends."
+  },
+  {
+    "Unique ID": "S_138",
+    "rep_id": "rep_1",
+    "Card Title": "Your heart rate variability is fantastic!",
+    "Card Contents (Insight) - Card was generated August 14": "Over the past month, your average heart rate variability was 83 ms, which is higher than 98% of other Fitbit users of similar age and gender. This is great news! Heart rate variability measures how well your body adapts to stress and recovers after exercise. Keep up the excellent work!",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.98,
+    "_model_rationale": "Includes explicit metrics: average HRV = 83 ms and a comparative statement: higher than 98% of similar users."
+  },
+  {
+    "Unique ID": "S_139",
+    "rep_id": "rep_1",
+    "Card Title": "Slept in on Tuesday?",
+    "Card Contents (Insight) - Card was generated August 14": "On Tuesday, you slept for 10 hours and 51 minutes, which is much longer than your typical sleep duration of around 7 hours and 45 minutes over the past month. How did you feel that day, and was there a reason you slept longer?",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.93,
+    "_model_rationale": "It states explicit sleep metrics (10h 51m vs typical 7h 45m) and a clear comparison to the past month average."
+  },
+  {
+    "Unique ID": "S_140",
+    "rep_id": "rep_1",
+    "Card Title": "Waking up often?",
+    "Card Contents (Insight) - Card was generated August 14": "Over the past 28 days, your awake percentage during sleep has been higher than 99% of other Fitbit users of similar age and gender. Awake percentage reflects how much time you spend awake while trying to sleep. Do you feel like you're waking up often during the night?",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.9,
+    "_model_rationale": "Includes a clear comparative metric: awake percentage over the past 28 days is higher than 99% of similar users."
+  },
+  {
+    "Unique ID": "S_141",
+    "rep_id": "rep_1",
+    "Card Title": "Traveling to Seattle this week?",
+    "Card Contents (Insight) - Card was generated August 14": "Since you're traveling to Seattle this week, try to stick to your regular bedtime as much as possible, even with the time change. It can help you feel more rested and ready to enjoy your trip!",
+    "1. Data Observation": "No",
+    "model_label": "NO",
+    "_model_conf": 0.9,
+    "_model_rationale": "Provides general sleep advice without any explicit Fitbit metric or user-specific comparison."
+  },
+  {
+    "Unique ID": "S_142",
+    "rep_id": "rep_1",
+    "Card Title": "Weekend bedtimes",
+    "Card Contents (Insight) - Card was generated August 14": "I noticed that your weekend bedtimes are usually later than your weekday bedtimes by about 36 minutes. For better sleep, try to maintain a consistent bedtime, even on weekends.",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.96,
+    "_model_rationale": "It states a concrete comparison: weekend bedtimes are later than weekday bedtimes by about 36 minutes."
+  },
+  {
+    "Unique ID": "S_143",
+    "rep_id": "rep_1",
+    "Card Title": "Fantastic HIIT Workout Today",
+    "Card Contents (Insight) - Card was generated August 14": "You achieved your best vigorous zone minutes today with 74 minutes in the zone! This is much higher than your typical value of 16 vigorous zone minutes. Keep up the excellent work with your HIIT workouts.",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.9,
+    "_model_rationale": "It states explicit metrics and comparisons: “74 minutes in the zone” and “higher than your typical value of 16 vigorous zone minutes,” noting it was the best today."
+  },
+  {
+    "Unique ID": "S_144",
+    "rep_id": "rep_1",
+    "Card Title": "Great Sleep Last Night!",
+    "Card Contents (Insight) - Card was generated August 14": "You got a sleep score of 90 last night, which is really great! Plus, your heart rate variability was 76 ms, which is also excellent. Since you're working on building strength, getting good sleep is super important. How are you feeling today?",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.95,
+    "_model_rationale": "It explicitly states concrete metrics: a sleep score of 90 and HRV of 76 ms."
+  },
+  {
+    "Unique ID": "S_145",
+    "rep_id": "rep_1",
+    "Card Title": "Feeling recovered?",
+    "Card Contents (Insight) - Card was generated August 14": "You're building strength, and deep sleep can really help your muscles recover. You got less deep sleep last night (59 minutes) than you did on Monday (1 hour and 33 minutes). Have you been feeling fully recovered after your workouts?",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.92,
+    "_model_rationale": "It states explicit Fitbit metrics and a comparison: 59 minutes of deep sleep last night vs 1 hour 33 minutes on Monday."
+  },
+  {
+    "Unique ID": "S_146",
+    "rep_id": "rep_1",
+    "Card Title": "Do you feel rested?",
+    "Card Contents (Insight) - Card was generated August 14": "You're getting a lot of deep sleep, with about 19% of your total sleep being deep sleep. That's more than 90% of other Fitbit users like you! However, you're also awake for about 32 minutes per night on average, which is more than 99% of other Fitbit users like you. You also sometimes have long periods before reaching quality sleep. With that in mind, do you feel like you're getting restful sleep?",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.97,
+    "_model_rationale": "States explicit metrics (19% deep sleep, 32 minutes awake) and comparisons to others (more than 90% and 99% of users). The core is sleep metrics, not workout planning."
+  },
+  {
+    "Unique ID": "S_147",
+    "rep_id": "rep_1",
+    "Card Title": "Weekend vs. Weekday Sleep",
+    "Card Contents (Insight) - Card was generated August 14": "It looks like your sleep schedule is quite different on the weekends compared to weekdays. On average, you go to bed much later on weekends, around 10:18 PM, compared to weekdays, around 01:44 AM. You also wake up later on weekends, get more total sleep (6 hours and 21 minutes versus 5 hours and 7 minutes), but less deep sleep (59 minutes versus 1 hour and 11 minutes) and more awake time (48 minutes versus 28 minutes). Does this difference in sleep patterns affect how rested you feel during the week?",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.95,
+    "_model_rationale": "The card lists explicit Fitbit metrics and comparisons: bedtimes (10:18 PM vs 01:44 AM), total sleep (6h21m vs 5h7m), deep sleep (59m vs 1h11m), and awake time (48m vs 28m) contrasting weekends vs weekdays."
+  },
+  {
+    "Unique ID": "S_148",
+    "rep_id": "rep_1",
+    "Card Title": "Sleep Duration",
+    "Card Contents (Insight) - Card was generated August 14": "For the past 28 days, you've averaged only 1 hour and 4 minutes of sleep per night. That's much less than other Fitbit users like you, who average about 6 hours and 46 minutes. Getting enough sleep is really important for your overall health. When you sleep, your body repairs itself, which helps you feel better, think more clearly, and stay healthier.",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.96,
+    "_model_rationale": "States a concrete user metric (average 1h 4m sleep per night over 28 days) and a comparison to peers (6h 46m)."
+  },
+  {
+    "Unique ID": "S_149",
+    "rep_id": "rep_1",
+    "Card Title": "Resting Heart Rate",
+    "Card Contents (Insight) - Card was generated August 14": "Your average resting heart rate over the past month is 78 bpm, which is higher than 90% of other Fitbit users of similar age and gender. What do you think may be contributing to this?",
+    "1. Data Observation": "Yes",
+    "model_label": "YES",
+    "_model_conf": 0.97,
+    "_model_rationale": "It states a concrete metric (average RHR 78 bpm) and a clear comparison (higher than 90% of similar users)."
+  }
+]
